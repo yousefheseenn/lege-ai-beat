@@ -14,6 +14,7 @@ const LIBRARY = [
 const TYPE_LABEL = { drums: 'درامز', bass: 'باص', melody: 'ميلودي' };
 
 const state = { loops: [], targetBPM: 88, result: null, source: null, raf: 0 };
+window.__state = state;
 
 const $ = (id) => document.getElementById(id);
 const statusEl = $('status');
@@ -137,6 +138,7 @@ async function makeBeat() {
   $('make').disabled = true;
   setStatus('بيشتغل...');
   setProgress(0.02, 'بيبدأ');
+  console.log('makeBeat loops', state.loops.map((l) => l.name + ':' + l.analysis.type + ':' + l.analysis.bpm));
   const payload = {
     targetBPM: state.targetBPM,
     loops: state.loops.map((l) => ({
