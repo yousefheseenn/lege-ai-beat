@@ -1,6 +1,6 @@
 // app.js - the page: add loops, press a button, hear and download a full beat.
-import { analyzeLoop } from './analyze.js';
-import { encodeWav, SR } from './dsp.js';
+import { analyzeLoop } from './analyze.js?v=1797355298';
+import { encodeWav, SR } from './dsp.js?v=1797355298';
 
 const LIBRARY = [
   { file: 'loops/drums-main.wav', name: 'درامز أساسي' },
@@ -149,7 +149,7 @@ async function makeBeat() {
     })),
   };
   try {
-    const worker = new Worker('src/worker.js', { type: 'module' });
+    const worker = new Worker('src/worker.js?v=1797355298', { type: 'module' });
     const out = await new Promise((resolve, reject) => {
       worker.onmessage = (e) => {
         const m = e.data;
@@ -165,7 +165,7 @@ async function makeBeat() {
   } catch (err) {
     // fallback: do the work on the main thread if the worker cannot run
     try {
-      const { buildBeat } = await import('./arrange.js');
+      const { buildBeat } = await import('./arrange.js?v=1797355298');
       const res = buildBeat({ loops: payload.loops, targetBPM: state.targetBPM, onProgress: (p, msg) => setProgress(0.05 + p * 0.95, msg) });
       finishBuild({
         channels: res.channels.map((c) => c.buffer),

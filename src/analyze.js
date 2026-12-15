@@ -1,5 +1,5 @@
 // analyze.js - loop analysis: tempo, key, and what kind of loop it is.
-import { SR, toMono, fftInPlace, biquadHighpass, applyBiquad } from './dsp.js';
+import { SR, toMono, fftInPlace, biquadHighpass, applyBiquad } from './dsp.js?v=1797355298';
 
 const PITCH_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
 const KRUMHANSL_MAJOR = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88];

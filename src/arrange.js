@@ -1,5 +1,5 @@
 // arrange.js - turns a pile of loops into a full beat: arrangement, mix, master.
-import * as dsp from './dsp.js';
+import * as dsp from './dsp.js?v=1797355298';
 
 export const SR = 44100;
 

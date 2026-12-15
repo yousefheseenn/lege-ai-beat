@@ -1,5 +1,5 @@
 // worker.js - runs the arrangement + mix off the main thread
-import { buildBeat } from './arrange.js';
+import { buildBeat } from './arrange.js?v=1797355298';
 
 self.onmessage = (e) => {
   const { loops, targetBPM } = e.data;
