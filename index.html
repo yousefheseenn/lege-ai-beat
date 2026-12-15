@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ليجي — لوبات تبقى بيت كامل</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>استوديو ليجي</h1>
+  <p class="sub">حطّ اللوبات، الموقع يظبط السرعة و المقام و يرتّبهم بيت كامل و ينزّلهولك.</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>١. اللوبات</h2>
+    <div id="drop" class="drop">
+      <p class="big">اسحب ملفات WAV أو MP3 هنا</p>
+      <div class="row">
+        <button id="pick" class="ghost">اختار ملفات من جهازك</button>
+        <button id="libbtn" class="ghost">مكتبة اللوبات الجاهزة</button>
+      </div>
+      <input id="file" type="file" accept="audio/*,.wav,.mp3" multiple hidden>
+      <p class="hint">كل لوب الموقع بيقيس سرعته و مقامه لوحده و يعرف نوعه (درامز / باص / ميلودي).</p>
+    </div>
+    <div id="lib" class="lib hidden"></div>
+    <div id="list" class="list"></div>
+  </section>
+
+  <section class="card">
+    <h2>٢. السرعة</h2>
+    <div class="row center">
+      <button id="bpmDown" class="round">−</button>
+      <div class="bpmbox"><span id="bpm">88</span><small>BPM</small></div>
+      <button id="bpmUp" class="round">+</button>
+    </div>
+    <p class="hint">كل اللوبات بتتظبط على السرعة دي من غير ما المقام يتغير. الافتراضي ٨٨.</p>
+  </section>
+
+  <section class="card">
+    <h2>٣. اعمل بيت</h2>
+    <button id="make" class="primary">اعمل بيت</button>
+    <div id="progress" class="bar hidden"><div id="barfill"></div><span id="progresstext"></span></div>
+    <p class="hint">الموقع بيختار مين يدخل إمتى، يظبط السرعة و المقام، يخلط، و يطلعلك بيت كامل بالترتيب اللي تحت.</p>
+  </section>
+
+  <section class="card hidden" id="result">
+    <h2>الترتيب</h2>
+    <div id="sections" class="sections"></div>
+    <div class="player">
+      <button id="play" class="primary small">شغّل</button>
+      <button id="stop" class="ghost small">وقّف</button>
+      <div class="pbar"><div id="pfill"></div></div>
+      <span id="ptime" class="mono">0:00</span>
+    </div>
+    <div class="row">
+      <button id="dl" class="ghost">نزّل البيت WAV</button>
+      <button id="dlLoop" class="ghost">نزّل لوب ٨ بار</button>
+    </div>
+    <p id="specs" class="hint"></p>
+  </section>
+
+  <details class="card">
+    <summary>شرح سريع</summary>
+    <ul class="help">
+      <li><b>اختار ملفات من جهازك</b> — بتفتح ملفاتك تختار منها لوبات (wav أو mp3).</li>
+      <li><b>مكتبة اللوبات الجاهزة</b> — لوبات مدمجة في الموقع تجرب بيها على طول.</li>
+      <li><b>النوع</b> — الموقع بيحدده لوحده؛ لو غلط غيّره من القائمة (درامز / باص / ميلودي).</li>
+      <li><b>− و +</b> — بتغيّر سرعة البيت كله.</li>
+      <li><b>اعمل بيت</b> — بيبني الترتيب كامل و بيخلط و بيجهّز الصوت.</li>
+      <li><b>شغّل / وقّف</b> — تسمع البيت.</li>
+      <li><b>نزّل البيت WAV</b> — ملف صوت كامل تنزّله على جهازك.</li>
+      <li><b>نزّل لوب ٨ بار</b> — نفس البيت مقطوع لوب ٨ بار للشغل عليه.</li>
+    </ul>
+  </details>
+</main>
+
+<footer><span id="status">جاهز</span></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
