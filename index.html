@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ليجي — لوبات تبقى بيت كامل</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="app.webmanifest">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="app-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="lege-icon-192.png">
 </head>
 <body>
 <header>
@@ -78,5 +82,12 @@
 
 <footer><span id="status">جاهز</span></footer>
 <script type="module" src="src/app.js?v=1797355298"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
