@@ -1,0 +1,18 @@
+{
+  "name": "استوديو ليجي — لوبات تبقى بيت كامل",
+  "short_name": "ليجي",
+  "description": "حطّ اللوبات، الموقع يظبط السرعة و المقام و يرتّبهم بيت كامل و ينزّلهولك — بيشتغل من غير نت.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0c0f",
+  "theme_color": "#0b0c0f",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "lege-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "lege-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
